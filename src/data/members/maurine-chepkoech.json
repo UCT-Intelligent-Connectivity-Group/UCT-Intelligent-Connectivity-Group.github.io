@@ -1,11 +1,14 @@
 {
   "personal": "",
   "img": "/assets/team/whatsapp-image-2026-11-13-at-13.35.00.jpeg",
+  "scholar": "https://scholar.google.com/citations?user=Rq9QOw8AAAAJ&hl=en&source=sh%2Fx%2Fsrp%2Fwr%2Fm1%2F0&kgs=330e462de62ba93e",
   "honors": [],
   "name": "Maurine Chepkoech",
   "slug": "maurine-chepkoech",
   "order": 8,
-  "desc": "PhD candidate in the Intelligent Connectivity Group, Department of Electrical Engineering, University of Cape Town.",
+  "desc": "Hi Priyam, \nApologies for the delay, here is a short bio:\n\n\nMaurine is a PhD candidate in the Intelligent Connectivity Group. Her research focuses on intelligent Quality of Service and network-slice assurance for integrated 5G and Low Earth Orbit satellite networks. She investigates how 3GPP NR-NTN, O-RAN, and constrained reinforcement learning can work together to dynamically manage radio resources and maintain service-level agreements as network and satellite conditions evolve. Her work uses surgical telementoring as a representative mission-critical application, with the broader aim of enabling reliable and resilient connectivity in remote and underserved environments.\n\nMaurine is also a 5G Solution Architect at BubbleRAN, where her work focuses on open-source 5G systems, Open RAN, cloud-native deployments, CI/CD, NTN, and network automation.",
   "role": "PhD candidate",
+  "orcid": "https://orcid.org/0000-0001-7135-9991",
+  "email": "chpmau001@myuct.ac.za",
   "group": "postgraduate"
 }
